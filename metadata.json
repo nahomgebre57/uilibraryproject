@@ -1,0 +1,8 @@
+{
+  "name": "UIForge - All-in-One UI Resource Hub",
+  "description": "A centralized platform for developers and designers to find high-quality website templates, UI components, and design assets. Features an AI-powered component generator.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
